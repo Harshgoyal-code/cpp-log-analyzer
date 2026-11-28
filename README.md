@@ -27,35 +27,60 @@ A command-line log analysis tool built using C++ that reads log files, parses re
 
 ```text
 LogAnalyzer/
+├── data/
+│   └── sample.log
 ├── include/
 │   └── LogEntry.h
 ├── src/
 │   └── main.cpp
-├── data/
-│   └── sample.log
 ├── README.md
 └── .gitignore
 ```
 
 ## How to Run
 
-Compile:
+### Prerequisites
+- C++ compiler (G++)
+- Windows PowerShell or Terminal
 
-```bash
-g++ src/main.cpp -o LogAnalyzer
+### Step 1: Open the Project
+
+Open PowerShell in the LogAnalyzer project directory.
+
+### Step 2: Navigate to the Source Folder
+
+```powershell
+cd src
 ```
 
-Run:
+### Step 3: Compile the Project
 
-```bash
-./LogAnalyzer
+```powershell
+g++ main.cpp -o LogAnalyzer.exe
 ```
 
-On Windows:
+### Step 4: Run the Application
 
 ```powershell
 .\LogAnalyzer.exe
 ```
+
+### Step 5: Enter an IP Address
+
+When prompted, enter an IP address to compare Linear Search and Binary Search performance.
+
+Example:
+
+```text
+Enter IP for benchmarking: 10.0.0.12
+```
+
+The application will display:
+- Linear Search and Binary Search results.
+- Search execution time comparison.
+- HTTP status code frequency analysis.
+- Endpoint frequency analysis.
+- IP address frequency analysis.
 
 ## Performance Testing
 
